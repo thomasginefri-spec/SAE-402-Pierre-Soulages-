@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOULAGES | Accueil</title>
+  <link rel="icon" type="image/png" href="images/soulages-logo.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container">
+        <div class="header-row">
+          <a href="index.html" aria-label="Accueil OUTRENOIR">
+            <img class="logo" src="images/logo.png" alt="OUTRENOIR">
+          </a>
+          <nav class="nav" aria-label="Navigation principale">
+            <a class="is-active" href="index.html">Accueil</a>
+            <a href="custom.html">Custom</a>
+            <a href="about.html">A propos</a>
+          </nav>
+          <div class="header-actions">
+            <button class="mobile-toggle" data-mobile-toggle aria-expanded="false" aria-label="Ouvrir le menu">Menu</button>
+          </div>
+        </div>
+        <nav class="mobile-nav" data-mobile-nav aria-label="Navigation mobile">
+          <a class="is-active" href="index.html">Accueil</a>
+          <a href="custom.html">Custom</a>
+          <a href="about.html">A propos</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-home">
+        <div class="container hero-content">
+          <div class="text-block">
+            <img class="hero-logo" src="images/logo.png" alt="Logo OUTRENOIR">
+            <p class="eyebrow">L'art de reveler la lumiere dans l'obscurite</p>
+            <p class="lead">Inspiree par les oeuvres de Pierre Soulages, OUTRENOIR explore les nuances infinies du noir et la facon dont la lumiere transforme la matiere.</p>
+            <div class="actions">
+              <a class="btn btn-outline" href="custom.html">Personnaliser</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" style="position: relative; overflow: hidden; min-height: 78vh; display:flex; align-items:center; background:
+        linear-gradient(180deg, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.55) 18%, rgba(0,0,0,0.45) 38%, rgba(0,0,0,0.72) 100%),
+        url('images/home-revelez-bg.png') center/cover no-repeat;">
+        <div style="position:absolute; inset:0; background: linear-gradient(180deg, rgba(6,6,6,0.96) 0%, rgba(6,6,6,0.18) 24%, rgba(6,6,6,0.08) 52%, rgba(6,6,6,0.82) 100%);"></div>
+        <div class="container" style="position:relative; z-index:1;">
+          <div class="text-block" style="max-width: 920px;">
+            <h2 class="headline" style="font-size: clamp(2.6rem, 6vw, 5rem);">Revelez<br>le motif</h2>
+            <p class="lead" style="margin-inline: 0;">Explorez une experience interactive ou la lumiere revele les textures cachees du vetement, a la maniere des toiles de Soulages qui changent selon le regard.</p>
+            <div class="actions" style="justify-content: flex-start;">
+              <a class="btn btn-outline" href="custom.html">Essayer</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section streetwear-transition" style="position: relative; overflow: hidden; min-height: 84vh; display:flex; align-items:center; background:
+        linear-gradient(180deg, rgba(5,5,5,0.04) 0%, rgba(5,5,5,0.22) 16%, rgba(5,5,5,0.55) 42%, rgba(5,5,5,0.88) 100%),
+        url('images/home-streetwear-bg.png') center 8%/cover no-repeat;">
+        <div style="position:absolute; inset:0; background:
+          linear-gradient(180deg, rgba(5,5,5,0.9) 0%, rgba(5,5,5,0.12) 24%, rgba(5,5,5,0.28) 52%, rgba(5,5,5,0.84) 100%),
+          linear-gradient(90deg, rgba(0,0,0,0.62) 0%, rgba(0,0,0,0.24) 44%, rgba(0,0,0,0.58) 100%);"></div>
+        <div class="container" style="position:relative; z-index:1;">
+          <div class="text-block" style="max-width: 760px;">
+            <p class="eyebrow">Streetwear</p>
+            <h2 class="headline headline-lg" style="margin-top:1rem;">Un noir brut,<br>un langage urbain</h2>
+            <p class="lead" style="margin-inline:0;">
+              La marque inscrit le pull dans une vision streetwear: une silhouette ample, des volumes affirmes, une presence visuelle forte et une attitude libre inspiree de la rue, de la musique et du mouvement.
+            </p>
+            <p class="lead" style="margin-inline:0; max-width:700px;">
+              Le streetwear melange culture urbaine, confort premium et expression personnelle. C'est un style ne dans la rue, pense pour etre porte au quotidien, avec des pieces identitaires qui racontent une allure, une energie et une facon de se distinguer sans parler.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section video-background-section" aria-label="Video streetwear">
+        <video class="background-video" data-scroll-play muted loop playsinline preload="metadata">
+          <source src="assets/projet-video.mp4" type="video/mp4">
+          Votre navigateur ne prend pas en charge la lecture video.
+        </video>
+        <div class="video-background-overlay"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-row">
+          <div>
+            <img class="logo" style="width: 132px;" src="images/logo.png" alt="OUTRENOIR">
+            <p class="small-copy mt-2">Inspire par l'art de Pierre Soulages</p>
+          </div>
+          <div class="footer-links">
+            <a href="custom.html">Custom</a>
+            <a href="about.html">A propos</a>
+          </div>
+        </div>
+        <p class="footer-note">Copyright 2026. Tous droits reserves.</p>
+      </div>
+    </footer>
+  </div>
+  <script src="assets/site.js"></script>
+</body>
+</html>

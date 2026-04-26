@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SOULAGES | Demo lumiere</title>
+  <link rel="icon" type="image/png" href="images/soulages-logo.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <main class="section">
+    <div class="container" data-customizer style="max-width: 760px;">
+      <div class="section-heading">
+        <h1 class="headline headline-md">Effet lumiere</h1>
+        <p class="lead">Glissez la lumiere pour reveler le motif cache.</p>
+      </div>
+
+      <div class="panel customizer-stage">
+        <div class="light-stage" data-stage style="aspect-ratio:1 / 1;">
+          <img class="stage-image" data-base-image src="images/vide.png" alt="Pull noir">
+          <div class="reveal-layer" data-reveal-layer>
+            <img data-reveal-image src="images/dos.png" alt="Motif revele">
+          </div>
+          <div class="light-aura" data-light-aura></div>
+          <div class="light-handle" data-light-handle>
+            <div class="light-glow"></div>
+            <div class="light-ring"></div>
+            <div class="light-core">
+              <svg class="light-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/>
+              </svg>
+            </div>
+          </div>
+          <div class="hint-pill" data-hint>Glissez la lumiere</div>
+        </div>
+      </div>
+
+      <div class="panel side-panel mt-8">
+        <section>
+          <h2 class="headline headline-md" data-model-name>Sweat Texture</h2>
+          <p class="small-copy mt-4" data-model-description>Motif revele par la lumiere avec une demonstration statique en HTML, CSS et JavaScript.</p>
+        </section>
+        <section>
+          <div class="price-row">
+            <div>
+              <p class="meta-text">Configuration</p>
+              <p class="small-copy mt-2" data-selected-material-name>Coton bio - Taille M</p>
+            </div>
+            <strong class="headline headline-md" style="font-size:2rem;" data-total-price>180 EUR</strong>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+  <script src="assets/site.js"></script>
+</body>
+</html>
